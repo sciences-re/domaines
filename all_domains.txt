@@ -197,6 +197,7 @@ akbild.ac.at
 akdeniz.edu.tr
 akgskole.no
 akita-u.ac.jp
+akmb.gov.tr
 aknu.edu.in
 aksaray.edu.tr
 aktu.ac.in
@@ -375,6 +376,7 @@ asu.ac.in
 asu.edu
 at-hyogo.ac.jp
 at.edu.pl
+atam.gov.tr
 atauni.edu.tr
 atb-potsdam.de
 athena-innovation.gr
@@ -437,6 +439,7 @@ aybu.edu.tr
 aydin.edu.tr
 ayerseedss.ac.ug
 ayit.edu.cn
+ayk.gov.tr
 aylesbury.ac.uk
 aynu.edu.cn
 ayrshire.ac.uk
@@ -521,6 +524,7 @@ bcu.ac.uk
 bdm.no
 bdren.net.bd
 bdu.ac.in
+bdu.edu.et
 beauxartsnantes.fr
 bedford.ac.uk
 beds.ac.uk
@@ -979,6 +983,7 @@ cetem.gov.br
 cetene.gov.br
 ceu.edu
 ceub.br
+ceuma.br
 cfau.edu.cn
 cfri.edu.cn
 cgee.org.br
@@ -1025,6 +1030,7 @@ cicams.ac.cn
 cicbiogune.es
 cicbiomagune.es
 ciciban-nm.si
+cicr.org.in
 ciels.it
 ciemat.es
 cienciaviva.pt
@@ -1230,7 +1236,6 @@ cpqd.com.br
 cpu.edu.cn
 cpu.fr
 cput.ac.za
-cqcst.edu.cn
 cqctcm.edu.cn
 cqie.edu.cn
 cqmu.edu.cn
@@ -1522,6 +1527,7 @@ dkfz-heidelberg.de
 dkit.ie
 dknm.si
 dkrz.de
+dku.edu.et
 dla-marbach.de
 dlmu.edu.cn
 dlr.de
@@ -1596,6 +1602,7 @@ dsw.edu.pl
 dt-rs.si
 dti.sk
 dtu.dk
+dtu.edu.et
 du.ac.in
 du.edu
 du.lv
@@ -2094,7 +2101,6 @@ fjjxu.edu.cn
 fjmu.edu.cn
 fjnu.edu.cn
 fjord.kommune.no
-fjpsc.edu.cn
 fjs.org.br
 fjsmu.edu.cn
 fjtcm.edu.cn
@@ -2536,7 +2542,6 @@ gxufe.edu.cn
 gyc.ac.uk
 gyig.ac.cn
 gynzy-academie.nl
-gzarts.edu.cn
 gzhmu.edu.cn
 gzhu.edu.cn
 gznu.edu.cn
@@ -2935,6 +2940,7 @@ htw-saarland.de
 htwg-konstanz.de
 htwk-leipzig.de
 hu-berlin.de
+hu.edu.et
 hu.edu.pk
 hu.nl
 hua.gr
@@ -3219,6 +3225,7 @@ ikiam.edu.ec
 iknl.nl
 ikobagirls.sc.ug
 ikskole.no
+iksv.ac.in
 iku.edu.tr
 ikweragirls.sc.ug
 ill.eu
@@ -3228,7 +3235,6 @@ ilstu.edu
 ilvo.be
 imamu.edu.sa
 imap.edu.ng
-imau.edu.cn
 imbcams.com.cn
 imde.ac.cn
 imdea.org
@@ -3808,7 +3814,6 @@ kidokoss.sc.ug
 kielce.pl
 kienict.nl
 kif.hr
-kif.kg
 kifos.hr
 kifst.hr
 kigam.re.kr
@@ -3964,6 +3969,7 @@ kl.ac.at
 klepp.kommune.no
 klinika-golnik.si
 kln.ac.lk
+klu.ac.at
 klu.edu.tr
 klyuniv.ac.in
 kma.nl
@@ -4141,6 +4147,7 @@ ksu.edu
 ksu.edu.cn
 ksu.edu.sa
 ksu.edu.tr
+kswu.ac.in
 ktf-split.hr
 kth.se
 kts-trbovlje.si
@@ -5022,6 +5029,7 @@ neepu.edu.cn
 nefu.edu.cn
 neigae.ac.cn
 neigaehrb.ac.cn
+neist.res.in
 nelnet.net
 nelsongroup.ac.uk
 nem-tr.cz
@@ -5225,6 +5233,7 @@ nore-og-uvdal.kommune.no
 norid.no
 normandie-univ.fr
 noroff.no
+norquest.ca
 norskskolen.com
 northampton.ac.uk
 northamptoncollege.ac.uk
@@ -5922,7 +5931,6 @@ passhe.edu
 pasteur.fr
 pau.edu.tr
 paworseed.sc.ug
-pazhoulab.edu.cn
 pazu.si
 pb.cz
 pb.edu.pl
@@ -6064,6 +6072,7 @@ politawau.edu.my
 politieacademie.nl
 polito.it
 poljinos.hr
+pollub.edu.pl
 pollub.pl
 polsl.pl
 polymtl.ca
@@ -6288,6 +6297,7 @@ rennebu.kommune.no
 rennes-sb.com
 renu.ac.ug
 renyi.hu
+research-development-innovation.de
 research.gov
 research4life.org
 reseau-canope.fr
@@ -6585,7 +6595,6 @@ scv.si
 scvz.hr
 sczg.hr
 sd-upr.si
-sd.edu.cn
 sdaeu.edu.cn
 sdau.edu.cn
 sdccd.edu
@@ -6630,6 +6639,7 @@ selvita.hr
 semi.ac.cn
 semmelweis-univ.hu
 semmelweis.hu
+senac.br
 senai.br
 senaicimatec.com.br
 sendai-nct.ac.jp
@@ -6677,7 +6687,6 @@ shao.ac.cn
 sharda.ac.in
 shbs.no
 shcg.ac.uk
-shec.edu.cn
 sheffcol.ac.uk
 sheffield.ac.uk
 sheridancollege.ca
@@ -6838,6 +6847,7 @@ snasa.kommune.no
 snasamontessori.no
 snf.ch
 snfcc.org
+snk.sk
 snnu.edu.cn
 sns.it
 snspa.ro
@@ -7259,6 +7269,7 @@ tcm.ac.uk
 tcnj.edu
 tcu.edu
 tdc.ac.jp
+tdk.gov.tr
 teak.fi
 teamuniversity.ac.ug
 tec.dk
@@ -7321,6 +7332,7 @@ thomroth.ac.uk
 ths.se
 thsti.in
 thu.ac.jp
+tibu.edu.tr
 ticaret.edu.tr
 tigem.it
 tigerfed.com.bd
@@ -7432,6 +7444,7 @@ ttamumoslim.sc.ug
 ttf.hr
 tti.lv
 ttig.no
+ttk.gov.tr
 ttk.hu
 ttu.edu
 ttu.ee
@@ -7769,6 +7782,7 @@ uftm.edu.br
 ufu.br
 ufv.br
 ufv.ca
+ufv.es
 ufvjm.edu.br
 ufz.de
 ufzg.hr
@@ -9070,7 +9084,6 @@ xjut.edu.cn
 xjzfu.edu.cn
 xmu.edu.cn
 xmut.edu.cn
-xnai.edu.cn
 xpu.edu.cn
 xsyu.edu.cn
 xtbg.ac.cn
@@ -9099,7 +9112,6 @@ yctu.edu.cn
 yeovil.ac.uk
 ygu.ac.jp
 yic.ac.cn
-yildiz.edu.tr
 ylioppilastutkinto.fi
 ymu.edu.cn
 ynao.ac.cn
@@ -9154,7 +9166,6 @@ zgs-ptuj.si
 zhaw.ch
 zhbluzern.ch
 zhdk.ch
-zhongxi.cn
 zi-mannheim.de
 zib.de
 zik-crnomelj.si
