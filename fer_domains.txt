@@ -1970,7 +1970,6 @@ fanshawec.ca
 fapeal.br
 fapepi.pi.gov.br
 fapes.es.gov.br
-fapesp.br
 fapeu.org.br
 farn-ct.ac.uk
 farnboroughsfc.ac.uk
@@ -2581,6 +2580,7 @@ hamk.fi
 hammerfest.kommune.no
 hampshire.edu
 hamradio.si
+hamu.edu.cn
 han.nl
 hancockcollege.edu
 handelsskolen.com
@@ -3038,6 +3038,7 @@ icar.org.in
 icardfr.in
 iccas.ac.cn
 iccs.gr
+iccv.ro
 icep-berlin.de
 icermali.org
 iceruganda.org
@@ -3060,7 +3061,6 @@ icsmaugeri.it
 ict-edu.fr
 ict-toulouse.fr
 ict.ac.cn
-ictp.it
 ide.go.jp
 idealinstitute.edu.in
 identityfor.co.uk
@@ -3253,6 +3253,7 @@ impcas.ac.cn
 imperial.ac.uk
 implad.ac.cn
 imr.ac.cn
+imsc.res.in
 imt-atlantique.fr
 imt-atlantique.net
 imt-bs.eu
@@ -3274,6 +3275,7 @@ inaf.it
 inalco.fr
 inantro.hr
 inca.gov.br
+ince.ro
 inderoy.kommune.no
 indiid.net
 indiraedu.com
@@ -4073,6 +4075,7 @@ knou.ac.kr
 knowdle.org
 kntb.cz
 knu.ac.kr
+knuba.edu.ua
 knust.edu.gh
 kobacaj.si
 kobe-cufs.ac.jp
@@ -4180,6 +4183,7 @@ kumamoto-u.ac.jp
 kumc.edu
 kunainital.ac.in
 kunstakademie-duesseldorf.de
+kunstakademiet.dk
 kure-nct.ac.jp
 kurume-it.ac.jp
 kurume-nct.ac.jp
@@ -4734,6 +4738,7 @@ mladizmaji.si
 mlcderuyter.nl
 mlp.cz
 mlritm.ac.in
+mlsu.ac.in
 mmc.nl
 mmgm.hu
 mmhapu.ac.in
@@ -5556,6 +5561,7 @@ os-maksadurjave.si
 os-malanedelja.si
 os-marijevere.si
 os-markovci.si
+os-mezica.si
 os-miklavz.si
 os-miren.si
 os-mirna.si
@@ -5766,7 +5772,6 @@ osmatijecopa.si
 osmedvode.si
 osmenges.si
 osmetlika.si
-osmezica.si
 osminka.si
 osmislinja.si
 osmj.si
@@ -6355,6 +6360,7 @@ rm.dk
 rmc.dk
 rmit.edu.au
 rmstu.ac.bd
+rmunify.com
 rncm.ac.uk
 rndc.bg
 rnngroup.ac.uk
@@ -8569,6 +8575,7 @@ utu.fi
 utwente.nl
 uu.nl
 uu.se
+uv.cl
 uv.es
 uva.es
 uva.nl
@@ -9089,7 +9096,6 @@ xtu.edu.cn
 xula.edu
 xupt.edu.cn
 xust.edu.cn
-xxmu.edu.cn
 xxu.edu.cn
 xynu.edu.cn
 xzit.edu.cn
