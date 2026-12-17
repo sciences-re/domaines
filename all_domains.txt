@@ -180,7 +180,6 @@ aiish.ac.in
 aiit.edu.cn
 aiktclibrary.org
 aims.edu.gh
-aiou.edu.pk
 aip.de
 aircas.ac.cn
 aircentre.org
@@ -347,6 +346,7 @@ as-skole.no
 asahi-u.ac.jp
 asahikawa-med.ac.jp
 asbu.edu.tr
+asds.edu.om
 aseral.kommune.no
 asfa.gr
 asfc.ac.uk
@@ -396,7 +396,6 @@ atu.ie
 atyakseedss.sc.ug
 au-plovdiv.bg
 au.dk
-au.edu.pk
 aua.gr
 aub.ac.bd
 aub.ac.uk
@@ -434,7 +433,6 @@ avkf.hu
 avp-rs.si
 avu.cz
 awi.de
-awkum.edu.pk
 aybu.edu.tr
 aydin.edu.tr
 ayerseedss.ac.ug
@@ -472,7 +470,6 @@ bandirma.edu.tr
 bangor.ac.uk
 bao.ac.cn
 baou.edu.in
-baqai.edu.pk
 bard.edu
 bardu.kommune.no
 barkingcollege.ac.uk
@@ -756,6 +753,7 @@ buas.nl
 buat.edu.in
 bubiitaseedss.sc.ug
 bubuloss.sc.ug
+buc.edu.om
 bucea.edu.cn
 buckingham.ac.uk
 bucknell.edu
@@ -765,13 +763,11 @@ buct.edu.cn
 budongoseed.sc.ug
 buenskole.no
 buet.ac.bd
-buetk.edu.pk
 buffalo.edu
 bufvc.ac.uk
 bugalocollegebwirya.sc.ug
 bugambi.sc.ug
 bugangariss.sc.ug
-buitms.edu.pk
 bujhansi.ac.in
 buk.edu.ng
 bukandulamixedss.sc.ug
@@ -817,7 +813,6 @@ bykle.kommune.no
 byu.edu
 bzmc.edu.cn
 bzu.edu.cn
-bzu.edu.pk
 bzuu.edu.cn
 caces.gob.ec
 cadbury.ac.uk
@@ -942,7 +937,6 @@ ceitec-sa.com
 cells.es
 cem.ac.uk
 cemaden.gov.br
-cemb.edu.pk
 cemfi.es
 cemps.ac.cn
 cenaero.be
@@ -1037,11 +1031,6 @@ cienciaviva.pt
 ciep.fr
 cift.res.in
 cigit.ac.cn
-ciit-attock.edu.pk
-ciit.edu.pk
-ciit.net.pk
-ciitlahore.edu.pk
-ciitwah.edu.pk
 ciktrebnje.si
 cineca.it
 cines.fr
@@ -1100,7 +1089,6 @@ cmi.no
 cmich.edu
 cmr.edu.in
 cmri.org.au
-cms-gscwu.edu.pk
 cmsr.si
 cmu.edu
 cmu.edu.cn
@@ -1152,7 +1140,6 @@ colostate.edu
 columbia.edu
 comboniburungira.sc.ug
 comillas.edu
-commecsinstitute.edu.pk
 commonwealthu.edu
 comprehensivehigh.sc.ug
 comsats.edu.pk
@@ -1300,10 +1287,10 @@ csir.co.za
 csn.edu
 csod.si
 csr.res.in
+css.edu.om
 cssd.ac.uk
 cssscal.org
 cstam.org.cn
-cstcloud.cn
 csu.ac.cn
 csu.edu.cn
 csub.edu
@@ -1355,11 +1342,7 @@ cuh.ac.in
 cuhimachal.ac.in
 cuhk.edu.cn
 cuhk.edu.hk
-cuiatd.edu.pk
-cuiatk.edu.pk
-cuilahore.edu.pk
 cuit.edu.cn
-cuiwah.edu.pk
 cujammu.ac.in
 cukerala.ac.in
 cuklibrary.ac.in
@@ -1410,7 +1393,6 @@ czu.cz
 czu.edu.cn
 czust.edu.cn
 daad.de
-dadabhoy.edu.pk
 dah.edu.sa
 dakabelass.sc.ug
 dal.ca
@@ -1534,6 +1516,7 @@ dlr.de
 dlu.edu.cn
 dlufl.edu.cn
 dlut.edu.cn
+dmi.ac.tz
 dmjx.dk
 dmmh.no
 dmt-lb.de
@@ -1605,6 +1588,7 @@ dtu.dk
 dtu.edu.et
 du.ac.in
 du.edu
+du.edu.om
 du.lv
 du.se
 dudleycol.ac.uk
@@ -1709,7 +1693,6 @@ eduid.se
 eduka.si
 eduserv.fr
 eduteams.org
-eek.ee
 eenet.ee
 efa.gr
 efc.ac.uk
@@ -1784,11 +1767,11 @@ embrapa.br
 embrapii.org.br
 emedea.it
 emescam.br
-emkts.ee
 emn.fr
 emory.edu
 empa.ch
 emse.fr
+emu.ee
 emuni.si
 enac.fr
 enap.ca
@@ -1860,6 +1843,7 @@ erf.hr
 erhvervsakademiaarhus.dk
 ernet.in
 erudio-gim.si
+eruni.org
 erzurum.edu.tr
 es.net
 esac.pt
@@ -1988,7 +1972,6 @@ fbk.eu
 fbn-dummerstorf.de
 fbu.edu.tr
 fccn.pt
-fccollege.edu.pk
 fceehamufu.edu.ng
 fceilawe.edu.ng
 fcetakoka.edu.ng
@@ -2195,7 +2178,6 @@ fucape.br
 fudan.edu.cn
 fuds.si
 fugashua.edu.ng
-fui.edu.pk
 fukuyama-u.ac.jp
 fulafia.edu.ng
 fullerton.edu
@@ -2266,8 +2248,6 @@ gchs.ac.ug
 gchumanrights.org
 gcu.ac.uk
 gcuc.edu.gh
-gcwuf.edu.pk
-gcwus.edu.pk
 gda.pl
 gde.hu
 gdmu.edu.cn
@@ -2281,7 +2261,6 @@ gdynia.pl
 gea-college.si
 geant.org
 gecdahod.ac.in
-gece.edu.pk
 gedik.edu.tr
 gei.de
 gelisim.edu.tr
@@ -2324,7 +2303,6 @@ gig.ac.cn
 giga-hamburg.de
 gigacandanga.net.br
 gih.se
-giki.edu.pk
 gildeopleidingen.nl
 gildeskal.kommune.no
 gim-ms.si
@@ -2401,6 +2379,7 @@ gokoseedss.sc.ug
 gol.kommune.no
 gold.ac.uk
 gombess.sc.ug
+google.com
 gop.edu.tr
 gorenjski-muzej.si
 goriskimuzej.si
@@ -2423,9 +2402,6 @@ gre.ac.uk
 greatplains.net
 green.ac.bd
 greenhillacademy.ac.ug
-greenwich.edu.pk
-greenwich.university
-greenwichglobal.institute
 grenoble-em.com
 grenoble-inp.fr
 grf.hr
@@ -2470,7 +2446,6 @@ gsbrezice.si
 gscelje.si
 gscerknica.si
 gscrnomelj.si
-gscwu.edu.pk
 gsg.si
 gsgr.si
 gsi.de
@@ -2507,11 +2482,9 @@ gtiit.edu.cn
 gtu.ac.in
 gtu.edu.tr
 gu.ac.ug
-gu.edu.pk
 gu.se
 guat.edu.cn
 guc.edu.cn
-gudgk.edu.pk
 guet.edu.cn
 gufe.edu.cn
 gug.ac.in
@@ -2639,6 +2612,7 @@ hck.hr
 hcmr.gr
 hcpa.edu.br
 hct.ac.uk
+hct.edu.om
 hcu-hamburg.de
 hcuge.ch
 hcw.ac.at
@@ -2762,8 +2736,6 @@ hischool.no
 hispuganda.org
 hist.edu.cn
 hit.edu.cn
-hitechuni.edu.pk
-hitecuni.edu.pk
 hitit.edu.tr
 hitra.kommune.no
 hivolda.no
@@ -2941,7 +2913,6 @@ htwg-konstanz.de
 htwk-leipzig.de
 hu-berlin.de
 hu.edu.et
-hu.edu.pk
 hu.nl
 hua.gr
 huaja.org
@@ -3216,7 +3187,6 @@ iitm.ac.in
 iitpkd.ac.in
 iitram.ac.in
 iitrpr.ac.in
-iiu.edu.pk
 iiuc.ac.bd
 ijf.hr
 ijs.si
@@ -3283,8 +3253,6 @@ indiid.net
 indiraedu.com
 indire.it
 indrefosen.kommune.no
-indus.edu.pk
-indusvalley.edu.pk
 ined.fr
 ineris.fr
 ines.gov.br
@@ -3359,7 +3327,6 @@ inz.si
 io-warnemuende.de
 io.kommune.no
 ioa.ac.cn
-iobm.edu.pk
 ioe.ac.cn
 ionio.gr
 ior.it
@@ -3410,7 +3377,6 @@ ipu-berlin.de
 ipu.hr
 ipv.pt
 ipvc.pt
-iqra.edu.pk
 ir-rs.si
 iram.es
 irb.hr
@@ -3467,12 +3433,10 @@ isp.hr
 ispa.pt
 isparta.edu.tr
 isprambiente.it
-isra.edu.pk
 iss.it
 iss.nl
 issas.ac.cn
 ist.ac.at
-ist.edu.pk
 ista.ac.at
 istanbul.edu.tr
 istat.it
@@ -3521,7 +3485,6 @@ itsturismo.it
 itsturismopuglia.it
 ittralee.ie
 itu.dk
-itu.edu.pk
 itu.edu.tr
 itvds.org
 iu.edu
@@ -3548,7 +3511,6 @@ iv.hr
 iveland.kommune.no
 ivie.es
 ivpp.ac.cn
-ivs.edu.pk
 ivw.info
 iwate-u.ac.jp
 iwcollege.ac.uk
@@ -3597,7 +3559,6 @@ jibc.ca
 jiit.ac.in
 jinjacollege.sc.ug
 jinjass.sc.ug
-jinnah.edu
 jisc.ac.uk
 jisu.edu.cn
 jit.ac.in
@@ -3625,7 +3586,6 @@ jotunheimenvgs.no
 jozmos.si
 jpv.ac.in
 jsga.edu.tr
-jsmu.edu.pk
 jsnu.edu.cn
 jssnu.edu.cn
 jssuni.edu.in
@@ -3770,7 +3730,6 @@ kefo.hu
 keio.ac.jp
 kek.jp
 kempel.nl
-kemu.edu.pk
 kendal.ac.uk
 kennesaw.edu
 kennisnet.nl
@@ -3785,13 +3744,11 @@ kfki.hu
 kfmc.med.sa
 kfskolen.no
 kfu.edu.sa
-kfueit.edu.pk
 kfupm.edu.sa
 kg.ac.rs
 kg.vgs.no
 kgbl.si
 kgi.edu
-kgmc.edu.pk
 kgtrebic.cz
 kh-freiburg.de
 kh-mz.de
@@ -3831,7 +3788,6 @@ kingsolomonss.sc.ug
 kingston-college.ac.uk
 kingston.ac.uk
 kinn.kommune.no
-kinnaird.edu.pk
 kinosiska.si
 kinoteka.si
 kinyogogaseed.sc.ug
@@ -3855,7 +3811,6 @@ kitantehillschool.com
 kitasato-u.ac.jp
 kitebiss.ac.ug
 kitumbass.sc.ug
-kiu.edu.pk
 kiwawuss.sc.ug
 kiyangavoc.sc.ug
 kiyenjesecschool.sc.ug
@@ -3982,7 +3937,6 @@ kmh.se
 kmj.si
 kmkg-mrah.be
 kmol.cz
-kmu.edu.pk
 knaw.nl
 knih-ck.cz
 knih-havirov.cz
@@ -4190,7 +4144,6 @@ kure-nct.ac.jp
 kurume-it.ac.jp
 kurume-nct.ac.jp
 kust.edu.cn
-kust.edu.pk
 kustwudil.edu.ng
 kuvempu.ac.in
 kva.se
@@ -4273,7 +4226,6 @@ lcm.ac.uk
 lcu.edu.cn
 lcudcc.edu.cn
 lcwc.ac.uk
-lcwu.edu.pk
 ldh.no
 ldu.edu.cn
 le.ac.uk
@@ -4312,7 +4264,6 @@ levanger.kommune.no
 leyton.ac.uk
 lfze.hu
 lgl.si
-lgu.edu.pk
 lhei.lv
 lhi.is
 lhu.edu.tr
@@ -4455,7 +4406,6 @@ lu-velenje.si
 lu.lv
 lu.se
 luas.edu.cn
-luawms.edu.pk
 lubagahospital.org
 lubirihighbuloba.ac.ug
 luc.edu
@@ -4524,7 +4474,7 @@ maher.ac.in
 mahindrauniversity.edu.in
 mail.com
 maine.edu
-maju.edu.pk
+majlisoman.om
 mak.ac.ug
 makererecollege.sc.ug
 makspecar.si
@@ -4624,6 +4574,7 @@ mdsskranj.si
 mdw.ac.at
 mdx.ac.uk
 meap.org.uk
+mec.edu.om
 mec.gov.br
 medeniyet.edu.tr
 medhub.com
@@ -4658,6 +4609,7 @@ mersin.edu.tr
 merthyr.ac.uk
 mesto-klimkovice.cz
 mesto-milovice.cz
+met.gov.om
 met.no
 metaalwerkzeeland.nl
 metfilmschool.ac.uk
@@ -4750,7 +4702,6 @@ mnma.ac.tz
 mnnit.ac.in
 mnnu.edu.cn
 mnom.si
-mnsuam.edu.pk
 mnzc.si
 mobile-university.de
 mocis.si
@@ -4840,6 +4791,7 @@ mt.kommune.no
 mta.ca
 mta.hu
 mtc.edu.cn
+mtc.edu.om
 mte.eu
 mtholyoke.edu
 mtsac.edu
@@ -4852,8 +4804,6 @@ mu.edu.tr
 mubas.ac.mw
 mubs.ac.ug
 muc.edu.cn
-muet.edu.pk
-muetkhp.edu.pk
 mug.edu.pl
 muhas.ac.tz
 muhn.edu.cn
@@ -4880,6 +4830,7 @@ murambaseedss.sc.ug
 murdoch.edu.au
 musashi.ac.jp
 musc.edu
+muscatuniversity.edu.om
 museogalileo.it
 museon-omniversum.nl
 museon.nl
@@ -4892,7 +4843,6 @@ musph.ac.ug
 must.ac.mw
 must.ac.ug
 must.edu.mo
-must.edu.pk
 mutundass.sc.ug
 muza.hr
 muzej-idrija-cerkno.si
@@ -4952,7 +4902,6 @@ nanoctr.cn
 napier.ac.uk
 nara-k.ac.jp
 nara-wu.ac.jp
-narc.gov.pk
 naro.go.ug
 naroysund.kommune.no
 narvik.kommune.no
@@ -4999,7 +4948,6 @@ ncl-coll.ac.uk
 ncl.ac.uk
 ncl.res.in
 ncoi.nl
-ncp.edu.pk
 ncri.ie
 ncshare.org
 ncstdlc.org
@@ -5023,7 +4971,6 @@ ndnu.edu.cn
 ndsu.edu
 ndu.ac.at
 ndu.ac.ug
-ndu.edu.pk
 ndvsu.org
 neau.edu.cn
 nebraska.edu
@@ -5075,7 +5022,6 @@ newman.ac.uk
 newtonfund.ac.uk
 newvic.ac.uk
 nfa.cz
-nfciet.edu.pk
 nfk.no
 nforsk.no
 nfsu.edu.in
@@ -5220,7 +5166,6 @@ noirlab.edu
 nombeseed.sc.ug
 nome.kommune.no
 noorderpoort.nl
-nooruse.ee
 norceresearch.no
 nord-aurdal.kommune.no
 nord-fron.kommune.no
@@ -5290,13 +5235,11 @@ ntsc.ac.cn
 ntt-east.co.jp
 ntu.ac.uk
 ntu.edu.cn
-ntu.edu.pk
 ntu.edu.sg
 ntua.gr
 ntungamoghs.sc.ug
 ntyneside.ac.uk
 nu.ac.bd
-nu.edu.pk
 nu.edu.sa
 nuaa.edu.cn
 nubu.no
@@ -5313,7 +5256,6 @@ nuim.ie
 nuist.edu.cn
 nujs.edu
 nulc.ac.uk
-numl.edu.pk
 nuonet.fr
 nup.ac.cy
 nupp.edu.ua
@@ -5321,7 +5263,6 @@ nure.ua
 nus.edu
 nus.edu.sg
 nust.edu.pk
-nutech.edu.pk
 nutrisources.com
 nuv.ac.in
 nvinjeru.ac.ug
@@ -5429,6 +5370,7 @@ ombaci.ac.ug
 omgk.hu
 omnipasskey.com
 omoross.ac.ug
+omren.om
 omu.edu.tr
 on.br
 oncologico.bari.it
@@ -5876,6 +5818,7 @@ oszk.hu
 oszrece.si
 oszuzemberk.si
 otago.ac.nz
+otc.edu.om
 oth-aw.de
 oth-regensburg.de
 otis.edu
@@ -5925,7 +5868,6 @@ panyimurss.sc.ug
 paqtc.org.br
 par.hr
 paramedicalinstitute.org
-parc.gov.pk
 parisdescartes.fr
 parisnanterre.fr
 parliament.uk
@@ -5956,7 +5898,6 @@ peizheng.edu.cn
 pembrokeshire.ac.uk
 pensedireito.com.br
 perdanauniversity.edu.my
-pern.edu.pk
 pes.edu
 pesg.hr
 pesnica.si
@@ -6000,12 +5941,8 @@ phwien.ac.at
 phzg.ch
 phzh.ch
 pic.es
-pide.edu.pk
-pide.org.pk
-pieas.edu.pk
 piet.co.in
 pietrocoppo.si
-pifd.edu.pk
 pik-potsdam.de
 pilar.hr
 pilkingtonmuguluka.sc.ug
@@ -6112,9 +6049,7 @@ preprostomontessori.si
 presernova.si
 presiuniv.ac.in
 preston.ac.uk
-preston.edu.pk
 prezihovvoranc.si
-prigo.cz
 primacy.ac.ug
 princeton.edu
 prinsesmaximacentrum.nl
@@ -6153,7 +6088,6 @@ ptsb.edu.my
 ptsn.edu.my
 ptss.edu.my
 ptu.edu.cn
-pu.edu.pk
 pub.ro
 public.hr
 puc-campinas.edu.br
@@ -6190,7 +6124,6 @@ pvzg.hr
 pw.edu.pl
 pwr.edu.pl
 qau.edu.cn
-qau.edu.pk
 qdbhu.edu.cn
 qdhhc.edu.cn
 qdio.ac.cn
@@ -6215,7 +6148,6 @@ qub.ac.uk
 queens.ac.uk
 queensu.ca
 queerknihovna.cz
-quest.edu.pk
 quinnipiac.edu
 qust.edu.cn
 qut.edu.au
@@ -6512,7 +6444,6 @@ sats.ac.za
 sats.edu.za
 sau.edu.bd
 sau.edu.cn
-sau.edu.pk
 sau.int
 sauarfriskole.no
 sauda.kommune.no
@@ -6765,7 +6696,6 @@ sipiss.sc.ug
 siq.si
 sirdal.kommune.no
 sirnak.edu.tr
-sisekaitse.ee
 sissa.it
 sist.si
 sisu.edu.cn
@@ -6833,13 +6763,11 @@ slub-dresden.de
 smartlearning.dk
 smartno-poh.si
 smatteo.pv.it
-smbbmu.edu.pk
 smbu.edu.cn
 smc.edu
 smgs.si
 smhi.se
 smith.edu
-smiu.edu.pk
 smk.dk
 smola.kommune.no
 smu.ac.uk
@@ -6938,6 +6866,7 @@ spts.si
 spu.ac.za
 spuvvn.edu
 squ.edu.cn
+squ.edu.om
 sr.edu.sa
 src.ac.uk
 srce.hr
@@ -7116,6 +7045,7 @@ stud-dom-lj.si
 studielink.nl
 studytafensw.edu.au
 stvincent.ac.uk
+su.edu.om
 su.se
 suaslj.si
 suat-sz.edu.cn
@@ -7145,7 +7075,6 @@ sunnfjord.kommune.no
 sunrisess.sc.ug
 supagro.fr
 supbiotech.fr
-superior.edu.pk
 supmaritime.fr
 supmeca.fr
 supsi.ch
@@ -7221,8 +7150,6 @@ syr.edu
 sysu.edu.cn
 syu.edu.cn
 syuct.edu.cn
-szabist-isb.edu.pk
-szabist.edu.pk
 szcu.edu.cn
 sze.hu
 szfe.hu
@@ -7541,7 +7468,6 @@ ua.ac.be
 ua.edu
 ua.es
 ua.pt
-uaar.edu.pk
 uab.cat
 uab.edu
 uab.es
@@ -7549,7 +7475,6 @@ uab.pt
 uac.pt
 uacg.bg
 uad.ac.uk
-uaf.edu.pk
 uah.edu
 uah.es
 uaic.ro
@@ -7721,8 +7646,6 @@ uespi.br
 uestar.edu.ec
 uestc.edu.cn
 uet.edu.pk
-uetmardan.edu.pk
-uetpeshawar.edu.pk
 uets.edu.ec
 uevora.pt
 uew.edu.gh
@@ -7814,7 +7737,6 @@ uhi.ac.uk
 uhk.cz
 uhpab.go.ug
 uhrs.edu.cn
-uhs.edu.pk
 uhsbagalkot.edu.in
 uhu.es
 ui.edu.ng
@@ -8383,20 +8305,17 @@ unthsc.edu
 untsystem.edu
 unyp.cz
 uoa.gr
-uob.edu.pk
+uob.edu.om
 uoc.ac.in
 uoc.cw
 uoc.edu
 uoc.gr
+uog.edu.pk
 uoguelph.ca
 uoh.cl
 uoh.edu.pk
 uoh.edu.sa
 uoi.gr
-uok.edu.pk
-uokajk.edu.pk
-uol.edu.pk
-uom.edu.pk
 uom.edu.sa
 uom.gr
 uonbi.ac.ke
@@ -8404,11 +8323,9 @@ uop.gr
 uoradea.ro
 uoregon.edu
 uos.ac.uk
-uos.edu.pk
 uotavalo.edu.ec
 uottawa.ca
 uow.edu.au
-uow.edu.pk
 uowm.gr
 up.ac.za
 up.edu.br
@@ -8423,7 +8340,6 @@ upe.br
 upec.edu.ec
 upei.ca
 upenn.edu
-upesh.edu.pk
 upf.br
 upf.edu
 upf.pf
@@ -8439,7 +8355,6 @@ upnm.edu.my
 upo.es
 upol.cz
 uportu.pt
-upr.edu.pk
 upr.si
 uprtou.ac.in
 ups.edu.ec
@@ -8487,7 +8402,6 @@ usf.edu.br
 usfq.edu.ec
 usherbrooke.ca
 usim.edu.my
-usindh.edu.pk
 usj.es
 uskudar.edu.tr
 usm.edu
@@ -8660,7 +8574,6 @@ vbu.ac.in
 vcc.ca
 vcccd.edu
 vcm.cz
-vcomsats.edu.pk
 vcu.edu
 vcw.ac.in
 vda.lt
@@ -8907,7 +8820,6 @@ vsvu.sk
 vt.edu
 vtc.edu.hk
 vu.edu.au
-vu.edu.pk
 vu.lt
 vu.nl
 vub.be
@@ -8953,7 +8865,6 @@ wcu.edu
 wcupa.edu
 webbased.co.uk
 weber.edu
-wecuw.edu.pk
 wehi.edu.au
 weizenbaum-institut.de
 weizmann.ac.il
@@ -9118,6 +9029,7 @@ yctu.edu.cn
 yeovil.ac.uk
 ygu.ac.jp
 yic.ac.cn
+yildiz.edu.tr
 ylioppilastutkinto.fi
 ymu.edu.cn
 ynao.ac.cn
@@ -9211,7 +9123,6 @@ zsem.hr
 zstu.edu.cn
 ztm.si
 zu.de
-zu.edu.pk
 zua.edu.cn
 zuel.edu.cn
 zufe.edu.cn
