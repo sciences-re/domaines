@@ -252,6 +252,7 @@ amres.ac.rs
 amss.ac.cn
 amsterdamumc.nl
 amtap.md
+amu.ac.in
 amu.cz
 amu.edu.pl
 amue.fr
@@ -892,6 +893,7 @@ cbu.ca
 cbu.edu.tr
 cbvk.cz
 ccad.ac.uk
+ccari.res.in
 ccbcmd.edu
 cccd.edu
 cccm.gov.pt
@@ -1213,6 +1215,7 @@ coventry.ac.uk
 coventrycollege.ac.uk
 cp2.g12.br
 cpb.nl
+cpcri.gov.in
 cpe.fr
 cphbusiness.dk
 cpi.si
@@ -1954,6 +1957,7 @@ fanshawec.ca
 fapeal.br
 fapepi.pi.gov.br
 fapes.es.gov.br
+fapesp.br
 fapeu.org.br
 farn-ct.ac.uk
 farnboroughsfc.ac.uk
@@ -2062,7 +2066,6 @@ filmakademie.de
 filmoteka.si
 filmovka.cz
 filmuniversitaet.de
-fine-arts-museum.be
 finep.gov.br
 fini-unm.si
 finnskogenmontessori.no
@@ -3352,7 +3355,6 @@ ipe.ac.cn
 ipen.br
 ipev.fr
 ipfdd.de
-ipg.pt
 iphy.ac.cn
 ipiaget.org
 ipiaget.pt
@@ -4293,6 +4295,7 @@ lirauni.ac.ug
 lis.ac.uk
 lis.nl
 liser.lu
+lisleheradmts.no
 lissa.si
 lit.edu.cn
 lit.eu
@@ -4756,6 +4759,7 @@ mpi.nl
 mpic.de
 mpie.de
 mpifg.de
+mpkv.ac.in
 mps.si
 mpt-velenje.si
 mpu.mp.br
@@ -4870,6 +4874,7 @@ mzu.edu.in
 mzuni.ac.mw
 mzuzutech.ac.mw
 naalya-schools.com
+naarm.org.in
 naba.it
 nabisunsagirls.ac.ug
 nabumalihs.sc.ug
@@ -4914,6 +4919,7 @@ naturalis.nl
 naturalsciences.be
 nau.edu
 nau.edu.cn
+nau.in
 nauss.edu.sa
 naval-acad.bg
 navarra.es
@@ -5054,6 +5060,7 @@ nie.ac.lk
 nieer.ac.cn
 niesr.ac.uk
 nif.org.in
+nifmd.res.in
 nifs-k.ac.jp
 nifs.ac.jp
 nift.ac.in
@@ -5081,6 +5088,7 @@ nimte.ac.cn
 nina.no
 nionett.no
 nioz.nl
+niperahm.ac.in
 niperrbl.ac.in
 nipgr.ac.in
 nipos.cz
@@ -5220,6 +5228,7 @@ nsk.hr
 nssc.ac.cn
 nstu.edu.bd
 nsu.ac.in
+nsu.edu.pk
 nsuk.edu.ng
 nsut.ac.in
 nsz.hr
@@ -5886,6 +5895,7 @@ pbs.edu.pl
 pbu.edu.my
 pct.edu
 pcz.pl
+pdkv.ac.in
 pdn.ac.lk
 pdsu.edu.cn
 pdx.edu
@@ -6060,6 +6070,7 @@ prsuniv.ac.in
 prva-os-sg.si
 prvagim.si
 prz.edu.pl
+ps-zrc-sazu.si
 psa.edu.my
 psas.edu.my
 psau.edu.sa
@@ -6671,6 +6682,8 @@ sikkimnlu.ac.in
 sikpos.si
 sikra.si
 sikt.no
+silanet.lv
+silava.lv
 siljan.kommune.no
 sim.ac.cn
 simac.dk
@@ -8320,6 +8333,7 @@ uop.gr
 uoradea.ro
 uoregon.edu
 uos.ac.uk
+uos.edu.pk
 uotavalo.edu.ec
 uottawa.ca
 uow.edu.au
@@ -8515,6 +8529,7 @@ uwaterloo.ca
 uwb.edu.pl
 uwc.ac.za
 uwe.ac.uk
+uwec.edu
 uwf.edu
 uwgb.edu
 uwindsor.ca
